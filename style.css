@@ -35,7 +35,7 @@ body {
   z-index: 5;
 }
 
-/*Peel button*/
+/* ---------- Peel button ---------- */
 .peel {
   --c: 22px;
   position: relative;
@@ -66,7 +66,7 @@ body {
 .peel:active { transform: scale(.97); }
 .peel:disabled { cursor: default; }
 
-/*Black stage */
+/* Black stage */
 #stage {
   position: fixed;
   inset: 0;
