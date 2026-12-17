@@ -1,6 +1,6 @@
 /* EDIT THESE IF DUMPED */
-const NAME   = "TINA";                 // the letters that shift everywhere
-const LINE_1 = "Happy Birthday Tina";  // falls and writes itself below the heart
+const NAME   = "JANE";                 // the letters that shift everywhere
+const LINE_1 = "Happy Birthday Jane";  // falls and writes itself below the heart
 const LINE_2 = "from Victor";
 
 
